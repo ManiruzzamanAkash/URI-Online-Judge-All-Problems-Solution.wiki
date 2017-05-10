@@ -23,9 +23,9 @@ Below solutions are available in this repository:<br />
 
 
 <tr>
-<td>1001</td>
-<td>Extremely Basic</td>
-<td>C, CPP, Java</td>
+<td><a href="https://github.com/ManiruzzamanAkash/URI-Online-Judge-All-Problems-Solution/blob/master/URI_1001.cpp">1001</a></td>
+<td><a href="https://github.com/ManiruzzamanAkash/URI-Online-Judge-All-Problems-Solution/blob/master/URI_1001.cpp">Extremely Basic</a></td>
+<td>C, <a href="https://github.com/ManiruzzamanAkash/URI-Online-Judge-All-Problems-Solution/blob/master/URI_1001.cpp">CPP</a>, <a href="https://github.com/ManiruzzamanAkash/URI-Online-Judge-All-Problems-Solution/blob/master/URI_1001.java">Java</a></td>
 </tr>
 
 <tr>
@@ -79,4 +79,100 @@ Below solutions are available in this repository:<br />
 <td>C, CPP, Java</td>
 </tr>
 
+<tr>
+<td>1010</td>
+<td>Simple Calculate</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1011</td>
+<td>Sphere	Sequential</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1012</td>
+<td>Area	Sequential</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1013</td>
+<td>The Greatest</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1014</td>
+<td>Consumption</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1015</td>
+<td>Distance Between Two Points</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1016</td>
+<td>Distance</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1017</td>
+<td>Fuel Spent</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1018</td>
+<td>Banknotes</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1019</td>
+<td>Time Conversion</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1020</td>
+<td>Age in Days</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1021</td>
+<td>Banknotes and Coins</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1035</td>
+<td>Selection Test 1</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1036</td>
+<td>Bhaskara's Formula</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1037</td>
+<td>Interval</td>
+<td>C, CPP, Java</td>
+</tr>
+
+<tr>
+<td>1038</td>
+<td>Snack</td>
+<td>C, CPP, Java</td>
+</tr>
 </table>
+<br />..Adding Here more URI online Judge Solution..Just wait and star the repository..
